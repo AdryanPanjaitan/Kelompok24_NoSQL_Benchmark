@@ -33,3 +33,10 @@ Pada sesi awal, akses lewat `localhost` menambah jeda sekitar 2 detik per koneks
 
 ## Batasan
 Penulisan SurrealDB memakai satu pernyataan `CREATE` per record, ArangoDB memakai cara massal. Latensi p95/p99 dan ukuran penyimpanan tidak diukur.
+
+## Pengujian tambahan dan autentikasi
+
+- `scripts_v2/benchmark_tambahan.py`: import 3×, read by key, p95/p99, throughput, ukuran direktori data. **Menghapus dan mengimpor ulang** data `records`. Hasil: `results_v2/extra_results.json`.
+- `scripts_v2/cek_login.py`: membandingkan login password dan token pada SurrealDB (hanya membaca). Hasil: `results_v2/auth_results.json`.
+
+`docker-compose.yml` disusun ulang dari `docker inspect` kontainer pengujian dan belum dijalankan. Jangan jalankan selagi kontainer `kelompok24-*` yang lama masih ada, karena namanya sama.

@@ -1,0 +1,28 @@
+# Disusun ulang dari `docker inspect` kontainer pengujian (bukan berkas asli).
+services:
+  arangodb:
+    image: arangodb:3.12.14
+    container_name: kelompok24-arangodb
+    ports: ["8529:8529"]
+    environment:
+      ARANGO_ROOT_PASSWORD: ${ARANGO_ROOT_PASSWORD:?isi di .env}
+    mem_limit: 3g
+    volumes:
+      - arango_data:/var/lib/arangodb3
+      - arango_apps:/var/lib/arangodb3-apps
+
+  surrealdb:
+    image: surrealdb/surrealdb:v4.1.0
+    container_name: kelompok24-surrealdb
+    ports: ["8000:8000"]
+    command: start --user root --pass ${SURREAL_ROOT_PASSWORD:?isi di .env} surrealkv:/data/database.db
+    mem_limit: 2g
+    volumes:
+      - surreal_data:/data
+      - surreal_logs:/logs
+
+volumes:
+  arango_data:
+  arango_apps:
+  surreal_data:
+  surreal_logs:

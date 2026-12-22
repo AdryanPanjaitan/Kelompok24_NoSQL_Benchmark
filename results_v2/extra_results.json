@@ -1,0 +1,217 @@
+{
+    "created_at": "2026-12-22T16:28:36.811610+07:00",
+    "import": {
+        "ArangoDB": {
+            "runs_seconds": [
+                4.685309799970128,
+                3.8938799999887124,
+                3.942768700013403
+            ],
+            "mean_seconds": 4.173986166657414,
+            "stdev_seconds": 0.4434934269361967,
+            "records_per_s": 23957.913612368626
+        },
+        "SurrealDB": {
+            "runs_seconds": [
+                247.78318349999608,
+                246.9381855999818,
+                244.50651069998275
+            ],
+            "mean_seconds": 246.40929326665355,
+            "stdev_seconds": 1.7011588652377108,
+            "records_per_s": 405.8288495303799
+        }
+    },
+    "read_by_key": {
+        "ArangoDB": {
+            "n": 5000,
+            "mean_ms": 3.343113840103615,
+            "stdev_ms": 0.6617644567465164,
+            "p50_ms": 3.152300021611154,
+            "p95_ms": 4.59289998980239,
+            "p99_ms": 6.009399949107319,
+            "throughput_ops_per_s": 299.1223296090349,
+            "mean_ms_per_repetition": [
+                3.189993899781257,
+                3.2148065001820214,
+                3.991301400295924,
+                3.17817460000515,
+                3.141292800253723
+            ],
+            "stdev_ms_between_repetitions": 0.36331538910445527
+        },
+        "SurrealDB": {
+            "n": 5000,
+            "mean_ms": 48.77132882011356,
+            "stdev_ms": 6.133152105154491,
+            "p50_ms": 47.21900000004098,
+            "p95_ms": 56.979000044520944,
+            "p99_ms": 69.21099999453872,
+            "throughput_ops_per_s": 20.50384978618,
+            "mean_ms_per_repetition": [
+                47.81061330076773,
+                47.95410579943564,
+                51.911319300183095,
+                48.16874419973465,
+                48.011861500446685
+            ],
+            "stdev_ms_between_repetitions": 1.7599905414464858
+        }
+    },
+    "query_latency": {
+        "filter_department": {
+            "ArangoDB": {
+                "n": 100,
+                "mean_ms": 33.27019400137942,
+                "stdev_ms": 3.3857503316541426,
+                "p50_ms": 32.16080000856891,
+                "p95_ms": 39.23769999528304,
+                "p99_ms": 45.875700016040355,
+                "throughput_ops_per_s": 30.056933240561772
+            },
+            "SurrealDB": {
+                "n": 100,
+                "mean_ms": 109.67054000182543,
+                "stdev_ms": 14.594706444186597,
+                "p50_ms": 105.81499995896593,
+                "p95_ms": 129.60109999403358,
+                "p99_ms": 178.02749999100342,
+                "throughput_ops_per_s": 9.118218985548491
+            }
+        },
+        "filter_age_range": {
+            "ArangoDB": {
+                "n": 100,
+                "mean_ms": 45.06158499920275,
+                "stdev_ms": 4.018320967174002,
+                "p50_ms": 43.5799999977462,
+                "p95_ms": 52.06349998479709,
+                "p99_ms": 58.961200003977865,
+                "throughput_ops_per_s": 22.19185144103769
+            },
+            "SurrealDB": {
+                "n": 100,
+                "mean_ms": 105.72790300298948,
+                "stdev_ms": 6.371295314136997,
+                "p50_ms": 105.70840002037585,
+                "p95_ms": 116.12069996772334,
+                "p99_ms": 121.63810001220554,
+                "throughput_ops_per_s": 9.458241122702725
+            }
+        },
+        "sort_score_top_100": {
+            "ArangoDB": {
+                "n": 100,
+                "mean_ms": 45.2061860030517,
+                "stdev_ms": 4.892275336109994,
+                "p50_ms": 43.92070003086701,
+                "p95_ms": 52.94749996392056,
+                "p99_ms": 60.70739997085184,
+                "throughput_ops_per_s": 22.120866377280617
+            },
+            "SurrealDB": {
+                "n": 100,
+                "mean_ms": 140.6764829979511,
+                "stdev_ms": 13.110546555076352,
+                "p50_ms": 135.9165000030771,
+                "p95_ms": 170.93759996350855,
+                "p99_ms": 178.5138999694027,
+                "throughput_ops_per_s": 7.108508676710127
+            }
+        },
+        "multiple_conditions": {
+            "ArangoDB": {
+                "n": 100,
+                "mean_ms": 40.351156002725475,
+                "stdev_ms": 4.567250698758851,
+                "p50_ms": 38.408300024457276,
+                "p95_ms": 49.53570000361651,
+                "p99_ms": 51.48830002872273,
+                "throughput_ops_per_s": 24.782437458110397
+            },
+            "SurrealDB": {
+                "n": 100,
+                "mean_ms": 113.29697500099428,
+                "stdev_ms": 10.464666290607243,
+                "p50_ms": 111.08320002676919,
+                "p95_ms": 133.30129999667406,
+                "p99_ms": 141.11829997273162,
+                "throughput_ops_per_s": 8.826360986171292
+            }
+        },
+        "aggregation_by_department": {
+            "ArangoDB": {
+                "n": 100,
+                "mean_ms": 53.65493100194726,
+                "stdev_ms": 4.707699134342474,
+                "p50_ms": 52.209699992090464,
+                "p95_ms": 61.73939997097477,
+                "p99_ms": 67.96130002476275,
+                "throughput_ops_per_s": 18.637615990293746
+            },
+            "SurrealDB": {
+                "n": 100,
+                "mean_ms": 141.0778499970911,
+                "stdev_ms": 9.179584650147994,
+                "p50_ms": 138.4218000457622,
+                "p95_ms": 152.4036999908276,
+                "p99_ms": 169.61280000396073,
+                "throughput_ops_per_s": 7.08828494353025
+            }
+        }
+    },
+    "environment": {
+        "ArangoDB": {
+            "image": "arangodb:3.12.14",
+            "path": "/entrypoint.sh",
+            "args": [
+                "arangod"
+            ],
+            "memory_limit_bytes": 3221225472,
+            "mounts": [
+                {
+                    "type": "volume",
+                    "destination": "/var/lib/arangodb3"
+                },
+                {
+                    "type": "volume",
+                    "destination": "/var/lib/arangodb3-apps"
+                }
+            ]
+        },
+        "SurrealDB": {
+            "image": "surrealdb/surrealdb:v4.1.0",
+            "path": "/surreal",
+            "args": [
+                "start",
+                "--user",
+                "root",
+                "--pass",
+                "***",
+                "surrealkv:/data/database.db"
+            ],
+            "memory_limit_bytes": 2147483648,
+            "mounts": [
+                {
+                    "type": "volume",
+                    "destination": "/data"
+                },
+                {
+                    "type": "volume",
+                    "destination": "/logs"
+                }
+            ]
+        }
+    },
+    "storage": {
+        "ArangoDB": {
+            "path": "/var/lib/arangodb3",
+            "bytes": 80132884
+        },
+        "SurrealDB": {
+            "path": "/data/database.db",
+            "bytes": 53810284
+        }
+    },
+    "storage_note": "Total file pada direktori data, termasuk berkas sistem, log/WAL, dan sisa data dari pengujian sebelumnya; bukan ukuran murni 100.000 record."
+}
