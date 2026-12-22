@@ -1,0 +1,13 @@
+{
+    "target": 100000,
+    "source_count": 100000,
+    "arango_count": 100000,
+    "surreal_count": 100000,
+    "arango_unique_ids": 100000,
+    "surreal_unique_ids": 100000,
+    "arango_missing_ids": 0,
+    "surreal_missing_ids": 0,
+    "arango_mismatches": 0,
+    "surreal_mismatches": 0,
+    "status": "LULUS"
+}

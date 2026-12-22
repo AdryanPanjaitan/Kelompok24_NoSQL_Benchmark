@@ -1,0 +1,21 @@
+{
+    "project": "Kelompok24_NoSQL_Benchmark",
+    "dataset_name": "records_100k",
+    "total_records": 100000,
+    "seed": 24024,
+    "format": "JSONL",
+    "encoding": "UTF-8",
+    "schema": {
+        "record_id": "string",
+        "full_name": "string",
+        "email": "string",
+        "age": "integer",
+        "city": "string",
+        "department": "string",
+        "is_active": "boolean",
+        "score": "float",
+        "created_at": "ISO-8601 UTC string",
+        "tags": "array of strings"
+    },
+    "sha256": "e7c0f6f768b84e2e313d50c55612aa6b9d140dd53abe2a12a0a87708c435b105"
+}

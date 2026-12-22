@@ -1,0 +1,7 @@
+{
+    "dataset": "records_100k",
+    "target_records": 100000,
+    "batch_size": 1000,
+    "arangodb_import_seconds": 4.286207900033332,
+    "surrealdb_import_seconds": 246.2165568000055
+}
